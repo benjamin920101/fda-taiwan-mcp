@@ -1,0 +1,14 @@
+{
+  "name": "agent_generated_fda_taiwan_drug_search",
+  "exhibit_name": "台灣FDA藥品查詢服務器",
+  "type": 3,
+  "command": "sh /workspace/fda-taiwan-mcp/run.sh",
+  "args": [],
+  "env": {},
+  "description": "台灣FDA藥品查詢MCP服務器，提供完整的藥品資訊查詢和仿單下載功能。支援英文品名查詢、驗證碼處理、仿單批量下載等核心功能。使用前需先獲取驗證碼圖片並手動輸入4位數字驗證碼。",
+  "description_for_agent": "台灣FDA藥品查詢服務器，提供藥品資訊查詢和仿單下載功能。核心工具包括：1)search_drugs_by_english_name-英文品名查詢（需驗證碼）2)get_captcha_image-獲取驗證碼圖片 3)download_insert-下載仿單PDF 4)advanced_drug_search-多條件查詢 5)batch_download_inserts-批量下載。使用時需配合驗證碼輸入。",
+  "user_params": {
+    "args": {},
+    "env": {}
+  }
+}
